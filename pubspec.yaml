@@ -1,5 +1,5 @@
 name: prueba_rojo_azul
-description: Aplicacion Android de prueba: cambia el fondo de rojo a azul al tocar el texto.
+description: "Aplicacion Android de prueba: cambia el fondo de rojo a azul al tocar el texto."
 publish_to: 'none'
 version: 1.0.0+1
 
